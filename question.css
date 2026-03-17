@@ -1,0 +1,47 @@
+.main{
+    background-color:aliceblue;
+    display: grid;
+    grid-template-columns: 400px 400px  ;
+    gap: 20px;
+    justify-content: center;
+    align-content: center;
+    margin-top: 20px;
+
+
+
+}
+ 
+.first{
+    background-color: rgb(241, 76, 76);
+    height: 200px;
+    border-radius: 25px;
+    padding-left: 25px;
+    
+    
+}
+ .photo{
+    padding-left: 72%;
+
+ }
+ 
+.sec{
+    background-color: rgb(37,37,195);
+    height: 200px;
+    border-radius: 25px;
+    padding-left: 25px;
+    
+}
+.third{
+    background-color: rgb(138, 17, 17);
+    height: 200px;
+    border-radius: 25px;
+    padding-left: 25px;
+
+}
+.fourth{
+    background-color:rgb(210, 157, 9);
+    height: 200px;
+    border-radius: 25px;
+    padding-left: 25px;
+    
+}
